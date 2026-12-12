@@ -1,0 +1,31 @@
+Date,Category,Description,Amount,Payment_Method,Month
+2025-01-02,Food,Lunch,150,UPI,January
+2025-01-05,Transport,Bus Ticket,40,Cash,January
+2025-01-08,Shopping,Clothes,1200,Debit Card,January
+2025-01-12,Food,Dinner,250,UPI,January
+2025-01-15,Bills,Electricity Bill,900,UPI,January
+2025-01-18,Entertainment,Movie,350,Credit Card,January
+2025-01-22,Groceries,Vegetables,600,Cash,January
+2025-01-25,Health,Medicine,300,UPI,January
+2025-02-02,Food,Breakfast,100,Cash,February
+2025-02-05,Transport,Auto Fare,80,UPI,February
+2025-02-09,Shopping,Shoes,1800,Credit Card,February
+2025-02-13,Education,Books,500,UPI,February
+2025-02-17,Bills,Mobile Recharge,399,UPI,February
+2025-02-20,Groceries,Supermarket,750,Debit Card,February
+2025-02-24,Entertainment,Game,200,Credit Card,February
+2025-03-01,Food,Restaurant,300,UPI,March
+2025-03-04,Transport,Bus Ticket,50,Cash,March
+2025-03-08,Shopping,Accessories,950,Debit Card,March
+2025-03-12,Health,Clinic,450,UPI,March
+2025-03-16,Groceries,Groceries,800,Cash,March
+2025-03-20,Food,Food Delivery,220,UPI,March
+2025-03-24,Bills,Internet Bill,700,UPI,March
+2025-03-27,Education,Course Fee,1500,Credit Card,March
+2025-04-02,Transport,Cab Fare,180,UPI,April
+2025-04-05,Food,Lunch,180,Cash,April
+2025-04-09,Shopping,Shopping,2500,Credit Card,April
+2025-04-13,Groceries,Vegetables,400,Debit Card,April
+2025-04-17,Entertainment,Cinema,300,UPI,April
+2025-04-21,Bills,Water Bill,250,UPI,April
+2025-04-25,Health,Medicine,350,Cash,April
